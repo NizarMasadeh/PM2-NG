@@ -1,5 +1,5 @@
 export const environment = {
     production: false,
-    apiUrl: "http://100.80.80.80:3000/api",
+    apiUrl: "https://pm2-nest.nizar.io/api",
 }
 
